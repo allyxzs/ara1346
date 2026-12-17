@@ -1,0 +1,56 @@
+{
+  "budgetMinutes": 150,
+  "interests": [
+    "tragedy",
+    "backstage"
+  ],
+  "stops": [
+    {
+      "id": "T1",
+      "name": "Old Municipal Stage",
+      "year": 1911,
+      "minutes": 45,
+      "interest": 88,
+      "themes": [
+        "tragedy",
+        "architecture"
+      ],
+      "accessible": true
+    },
+    {
+      "id": "T2",
+      "name": "Puppet Workshop Alley",
+      "year": 1968,
+      "minutes": 30,
+      "interest": 76,
+      "themes": [
+        "puppetry",
+        "backstage"
+      ],
+      "accessible": false
+    },
+    {
+      "id": "T3",
+      "name": "Mask Maker's Atelier",
+      "year": 1935,
+      "minutes": 40,
+      "interest": 82,
+      "themes": [
+        "backstage",
+        "craft"
+      ],
+      "accessible": true
+    },
+    {
+      "id": "T4",
+      "name": "Open-Air Amphitheatre",
+      "year": 1999,
+      "minutes": 60,
+      "interest": 70,
+      "themes": [
+        "comedy"
+      ],
+      "accessible": true
+    }
+  ]
+}
